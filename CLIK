@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Anderson Alfonso — Artista medial</title>
+<meta name="description" content="Artista medial, video mapper y director del Palmira Mapping Festival. Cali, Colombia.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><path d='M10 30h80M10 50h80M10 70h80M30 10v80M50 10v80M70 10v80' stroke='white' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff;--mute:#8d8d99;--line:#26262e;--p:#ff2d6e;--c:#28dcff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:#000}
+body{background:#000;color:var(--ink);font:400 1.05rem/1.5 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--c);outline-offset:4px}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,.bar{position:relative;z-index:1}
+.bar{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:1.1rem 1.5rem;font-size:.9rem;mix-blend-mode:difference;z-index:3}
+.bar nav{display:flex;gap:1.5rem}
+.bar a:hover{color:var(--p)}
+#clk{font-variant-numeric:tabular-nums}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:6rem 1.5rem 2.5rem}
+h1{font:800 clamp(3.2rem,14vw,12rem)/.84 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em;font-variation-settings:"opsz" 96;mix-blend-mode:difference}
+.sub{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.4rem 2.5rem;max-width:56rem;color:#fff;mix-blend-mode:difference}
+.sub b{font-weight:600}
+.sec{display:grid;grid-template-columns:minmax(6rem,1fr) 5fr;gap:1rem 2rem;padding:3rem 1.5rem;background:linear-gradient(#000a,#000 18%)}
+.sec>h2{font:500 .95rem/1.5 inherit;color:var(--mute);position:sticky;top:3.6rem;align-self:start}
+.r{display:grid;grid-template-columns:4.5rem 1fr auto;gap:1rem;align-items:baseline;padding:1rem 0;border-top:1px solid var(--line);transition:padding .25s,color .25s;cursor:default}
+.r:last-child{border-bottom:1px solid var(--line)}
+.r .y{color:var(--mute);font-size:.9rem;font-variant-numeric:tabular-nums}
+.r .t{font:600 clamp(1.3rem,3.2vw,2.4rem)/1.1 inherit;letter-spacing:-.02em}
+.r .d{color:var(--mute);font-size:.92rem;text-align:right;max-width:17rem}
+.r:hover,.r:focus-visible{padding-left:1rem;color:var(--c)}
+.r:hover .d,.r:focus-visible .d{color:var(--ink)}
+.txt{max-width:36rem;font-size:1.15rem}
+.txt p+p{margin-top:1rem;color:var(--mute)}
+.tags{margin-top:1.4rem;color:var(--mute);font-size:.92rem}
+.big{font:800 clamp(1.6rem,7vw,5.5rem)/1 inherit;letter-spacing:-.04em;word-break:break-word}
+.big:hover{color:var(--p)}
+.links{margin-top:1.4rem;display:flex;gap:1.6rem;flex-wrap:wrap}
+.links a{border-bottom:1px solid var(--mute)}.links a:hover{border-color:var(--c);color:var(--c)}
+footer{position:relative;z-index:1;background:#000;padding:1.5rem;color:var(--mute);font-size:.85rem}
+@media(max-width:700px){.sec{grid-template-columns:1fr}.sec>h2{position:static}.r{grid-template-columns:3.5rem 1fr}.r .d{grid-column:2;text-align:left}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div class="bar"><span>Cali <span id="clk"></span></span><nav><a href="#2026">2026</a><a href="#obras">Obras</a><a href="#contacto">Contacto</a></nav></div>
+
+<main>
+<section class="hero">
+<h1>Luis<br>Anderson<br>Alfonso</h1>
+<div class="sub"><span><b>Xtaticus y Wavemapper</b></span><span>Artista medial. Video mapping, realidad virtual, cine expandido.</span></div>
+</section>
+
+<section class="sec" id="2026"><h2>2026</h2><div>
+<a class="r" data-m="4" tabindex="0"><span class="y">Dirección</span><span class="t">Palmira Mapping Festival</span><span class="d">Director</span></a>
+<div class="r" data-m="3" tabindex="0"><span class="y">Cali</span><span class="t">FICCALI</span><span class="d">Productor de cine expandido</span></div>
+<div class="r" data-m="1" tabindex="0"><span class="y">Escena</span><span class="t">Sucursalfest</span><span class="d">Como Xtaticus y Wavemapper</span></div>
+<div class="r" data-m="0" tabindex="0"><span class="y">USC</span><span class="t">Dos masterclass</span><span class="d">Mapping y formatos de alto impacto</span></div>
+<div class="r" data-m="1" tabindex="0"><span class="y">Equipo</span><span class="t">Yawa</span><span class="d">Hace 8 meses<!-- EDITAR: tu cargo en Yawa --></span></div>
+</div></section>
+
+<section class="sec" id="obras"><h2>Obras</h2><div>
+<a class="r" data-m="2" href="https://vimeo.com/1045079975" target="_blank" rel="noopener"><span class="y">2024</span><span class="t">Biomorfosis</span><span class="d">Sala inmersiva transmedia. Estímulo de Creación 2024</span></a>
+<a class="r" data-m="2" href="https://vimeo.com/1085172172" target="_blank" rel="noopener"><span class="y">2025</span><span class="t">Niños del Silencio</span><span class="d">Experiencia de realidad virtual</span></a>
+<div class="r" data-m="1" tabindex="0"><span class="y">2019</span><span class="t">Decantación Corporal</span><span class="d">VR y paisaje sonoro. Media Arts 2019</span></div>
+<a class="r" data-m="0" href="https://vimeo.com/176731496" target="_blank" rel="noopener"><span class="y">2016</span><span class="t">Nodos, Cuerpos en Expansión</span><span class="d">Animación 3D para danza interactiva</span></a>
+<a class="r" data-m="4" href="https://www.youtube.com/watch?v=i2paWuLDWBE" target="_blank" rel="noopener"><span class="y">2025</span><span class="t">Mapping Palmira</span><span class="d">Alumbrado navideño y domo 360°</span></a>
+</div></section>
+
+<section class="sec"><h2>Mapping</h2><div class="txt">
+<p>Cali, Palmira, Pereira y Bucaramanga: catedrales, plazas y un domo de 20 metros para los 483 años de Cali. En 2013 dirigí el arte de animación y 3D de la inauguración de los World Games.</p>
+<p class="tags">Feria de Cali 66, Alumbrados 2019–2025, Domo 360°, World Games 2013</p>
+</div></section>
+
+<section class="sec"><h2>Oficio</h2><div class="txt">
+<p>Productor multimedia del Museo La Tertulia desde 2018. Docente de mapping en Universidad del Cauca, Colombo Americano, FINCALI, EMA y USC.</p>
+<p>Formación en Transmedia Storytelling (UNSW Sídney), Python e IA (IBM), UX (Google) y pedagogía.</p>
+<p class="tags">TouchDesigner, Unreal Engine, Cinema 4D, Blender, After Effects, Resolume, Meta Quest</p>
+</div></section>
+
+<section class="sec" id="contacto"><h2>Contacto</h2><div>
+<a class="big" href="mailto:3dinamic@gmail.com">3dinamic@gmail.com</a>
+<div class="links"><a href="https://vimeo.com/950975142" target="_blank" rel="noopener">Video reel</a><a href="https://linkedin.com/in/luis-alfonso-3dinamic" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+</main>
+<footer>© 2026 Luis Anderson Alfonso. Cali, Colombia.</footer>
+
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,mode=0,px,py,tx,ty,t=0,last=0;
+function rs(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);x.fillStyle='#000';x.fillRect(0,0,W,H);if(px==null){px=tx=W/2;py=ty=H/2}}
+rs();addEventListener('resize',rs);
+addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;last=performance.now()});
+const mesh=o=>{const C=26,R=14,P=(i,j)=>{const X=i/C*W,Y=j/R*H,dx=px-X,dy=py-Y,f=Math.exp(-(dx*dx+dy*dy)/(W*W*.03));return[X+dx*.4*f+o,Y+dy*.4*f+Math.sin(t+i*.5+j*.4)*5]};
+x.beginPath();for(let j=0;j<=R;j++)for(let i=0;i<=C;i++){const[a,b]=P(i,j);i?x.lineTo(a,b):x.moveTo(a,b)}
+for(let i=0;i<=C;i++)for(let j=0;j<=R;j++){const[a,b]=P(i,j);j?x.lineTo(a,b):x.moveTo(a,b)}x.stroke()};
+const wave=o=>{for(let k=0;k<36;k++){const y0=H*(.1+.8*k/35),amp=14+90*Math.exp(-Math.pow((py-y0)/(H*.15),2));x.beginPath();
+for(let s=0;s<=W;s+=10){const y=y0+Math.sin(s*.006+t*1.3+k*.35)*amp*Math.sin(s/W*Math.PI)*(.6+.4*Math.sin(px/W*6+k));s?x.lineTo(s+o,y):x.moveTo(s+o,y)}x.stroke()}};
+const orbit=o=>{const cx=(W/2+px)/2,cy=(H/2+py)/2,m=Math.min(W,H);for(let i=0;i<260;i++){const a=i*2.39996+t*.25*(1+i%3*.35),r=m*(.1+(i%9)*.05);x.fillRect(cx+Math.cos(a)*r*1.5+o,cy+Math.sin(a)*r*.55+Math.sin(a+i)*r*.25,2,2)}};
+const scan=o=>{const n=70,sw=((t*.12)%1)*W;x.beginPath();for(let i=0;i<n;i++){const X=i/n*W+o,d=Math.abs(X-px)/W,h=H*(.12+.5*Math.abs(Math.sin(i*.4+t*.7)))*(1+.8*Math.exp(-d*d*40));x.moveTo(X,H/2-h/2);x.lineTo(X,H/2+h/2)}x.stroke();x.fillRect(sw+o,0,2,H)};
+const dome=o=>{const cx=W/2+(px-W/2)*.3+o,cy=H*1.1,m=Math.max(W,H);x.beginPath();for(let k=1;k<18;k++){const r=k*m*.055+Math.sin(t+k)*6;x.moveTo(cx+r,cy);x.arc(cx,cy,r,0,Math.PI*2)}
+for(let a=0;a<28;a++){const g=Math.PI+a/27*Math.PI+Math.sin(t*.5)*.03;x.moveTo(cx,cy);x.lineTo(cx+Math.cos(g)*m*1.1,cy+Math.sin(g)*m*1.1)}x.stroke()};
+const M=[mesh,wave,orbit,scan,dome],L=[[-1.5,'rgba(255,45,110,.55)'],[1.5,'rgba(40,220,255,.55)'],[0,'rgba(255,255,255,.4)']];
+function step(){t+=.016;if(performance.now()-last>3000){tx=W/2+Math.cos(t*.4)*W*.3;ty=H/2+Math.sin(t*.3)*H*.25}
+px+=(tx-px)*.08;py+=(ty-py)*.08;x.globalCompositeOperation='source-over';x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,W,H);
+x.globalCompositeOperation='lighter';x.lineWidth=1;L.forEach(([o,c])=>{x.strokeStyle=x.fillStyle=c;M[mode](o)})}
+function loop(){step();requestAnimationFrame(loop)}
+if(reduce){for(let i=0;i<20;i++)step()}else loop();
+document.querySelectorAll('.r').forEach(el=>{const s=()=>{mode=+el.dataset.m;if(reduce)for(let i=0;i<20;i++)step()};el.addEventListener('mouseenter',s);el.addEventListener('focus',s)});
+const clk=document.getElementById('clk'),f=new Intl.DateTimeFormat('es-CO',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false,timeZone:'America/Bogota'});
+const tick=()=>clk.textContent=f.format(new Date());tick();if(!reduce)setInterval(tick,1000);
+</script>
+</body>
+</html>
